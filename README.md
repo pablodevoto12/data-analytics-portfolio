@@ -1,4 +1,4 @@
-# Portafolio de Análisis de Datos
+# Portfolio de Análisis de Datos
 
 Hola, soy analista de datos en formación y estoy desarrollando proyectos para mejorar mis habilidades en análisis y visualización de datos.
 
